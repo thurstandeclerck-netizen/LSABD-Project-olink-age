@@ -1,3 +1,0 @@
-# LSABD-Project-olink-age
-
-  
